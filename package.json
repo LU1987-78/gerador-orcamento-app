@@ -1,0 +1,29 @@
+{
+  "name": "gerador-orcamento",
+  "version": "1.0.0",
+  "description": "Aplicativo web para geração de orçamentos profissionais",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "dev": "npx live-server --port=3000 --open=/index.html",
+    "build": "echo 'Aplicativo pronto para produção'",
+    "test": "echo 'Testes não configurados ainda'"
+  },
+  "keywords": [
+    "orçamento",
+    "gerador",
+    "pdf",
+    "javascript",
+    "bootstrap",
+    "webapp"
+  ],
+  "author": "Desenvolvedor",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

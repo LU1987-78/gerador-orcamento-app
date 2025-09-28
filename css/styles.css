@@ -1,0 +1,195 @@
+/* Estilos customizados para o Gerador de Orçamento */
+
+:root {
+  --primary-color: #0d6efd;
+  --success-color: #198754;
+  --gradient-bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+.bg-gradient {
+  background: var(--gradient-bg);
+  min-height: 100vh;
+}
+
+/* Navbar customizada */
+.navbar-brand {
+  font-size: 1.5rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Cards com efeitos */
+.card {
+  transition: var(--transition);
+  border: none !important;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-header {
+  border: none !important;
+  padding: 1.5rem;
+}
+
+/* Form inputs melhorados */
+.form-control {
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  transition: var(--transition);
+  padding: 0.75rem 1rem;
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+  transform: translateY(-2px);
+}
+
+.form-label {
+  color: #495057;
+  margin-bottom: 0.75rem;
+}
+
+/* Botões customizados */
+.btn {
+  border-radius: 25px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: var(--transition);
+  border: none;
+  padding: 0.75rem 2rem;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.btn-success {
+  background: linear-gradient(45deg, #28a745, #20c997);
+}
+
+.btn-success:hover {
+  background: linear-gradient(45deg, #218838, #1ea085);
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, #007bff, #6610f2);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(45deg, #0056b3, #520dc2);
+}
+
+/* Resultado do orçamento */
+#resultadoCard {
+  animation: slideInUp 0.5s ease-out;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.resultado-item {
+  background: #f8f9fa;
+  border-left: 4px solid var(--primary-color);
+  padding: 1rem;
+  margin: 0.5rem 0;
+  border-radius: 0 10px 10px 0;
+  transition: var(--transition);
+}
+
+.resultado-item:hover {
+  background: #e9ecef;
+  transform: translateX(5px);
+}
+
+.valor-final {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--success-color);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+footer {
+  margin-top: auto;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 15px;
+  }
+  
+  .card-body {
+    padding: 2rem 1.5rem;
+  }
+  
+  .btn-lg {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+  }
+  
+  .navbar-brand {
+    font-size: 1.25rem;
+  }
+}
+
+/* Animações suaves */
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Loading spinner */
+.loading {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: #fff;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Tooltips customizados */
+.tooltip-inner {
+  background-color: var(--primary-color);
+  border-radius: 8px;
+}
+
+/* Efeitos de hover nos ícones */
+.fas, .far {
+  transition: var(--transition);
+}
+
+.card-header .fas:hover,
+.btn .fas:hover {
+  transform: scale(1.1);
+}
